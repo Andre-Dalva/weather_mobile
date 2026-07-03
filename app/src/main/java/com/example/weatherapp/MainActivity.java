@@ -25,9 +25,9 @@ public class MainActivity extends AppCompatActivity {
     private TextView minTempOutput;
     private TextView maxTempOutput;
     private TextView humidityOutput;
-    private TextView conditionOutput; // Corrected spelling
+    private TextView conditionOutput;
 
-    private final String API_KEY = "5f81ccb67da647b088f2f8de6309a80b";
+    private final String API_KEY = "Sorry prof I can't share it";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
